@@ -5,7 +5,7 @@ sap.ui.define([
 
     return Controller.extend("my.first.ui5.demouiapp.controller.Main", {
         onInit() {
-
+//new comment added to test git
             var localDataObj={name:"Mohan",cell:"987654321",Address:"New York",Country:"USA"};
 
             var localJson=new sap.ui.model.json.JSONModel(localDataObj);
