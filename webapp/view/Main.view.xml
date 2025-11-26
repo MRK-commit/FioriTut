@@ -1,0 +1,64 @@
+<mvc:View xmlns:form="sap.ui.layout.form" controllerName="my.first.ui5.demouiapp.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <form:SimpleForm editable="true"  >
+    
+    <Label text="Name"></Label>
+    <Input id="inp_txt" value="{/name}" width="40%" placeholder="Enter Name" description="My Input" showValueHelp="false">    </Input>
+
+    <Label text="Cell"></Label>
+    <Input id="inp_txt1" value="{/cell}" width="40%" placeholder="Enter Name" description="My Input" showValueHelp="false">    </Input>
+    
+    <Label text="Address"></Label>
+    <Input id="inp_txt2" width="40%" value="{/Address}" placeholder="Enter Name" description="My Input" showValueHelp="false">    </Input>
+    
+    <Label text="City"></Label>
+    <Input id="inp_txt3" width="40%" value="{/Country}" placeholder="Enter Name" description="My Input" showValueHelp="false">    </Input>
+    
+    </form:SimpleForm>
+
+    <Button text="Submit" type="Success" press="onClickFragment"></Button>
+
+        <Table id="idEmpTable" items="{/Employees}">
+                
+                <headerToolbar>
+                    <Toolbar>
+                        <Title text="Employee Details" level="H2"/>
+                    </Toolbar>
+                </headerToolbar>
+
+                <columns>
+                    <Column>
+                    <Text text="Emp ID" />
+                    </Column>
+                    <Column>
+                    <Text text="Name" />
+                    </Column>
+                    <Column>
+                    <Text text="Age" />
+                    </Column>
+                    <Column>
+                    <Text text="Department" />
+                    </Column>
+
+                     <Column>
+                    <Text text="Country" />
+                    </Column>
+                </columns>
+
+                <items>
+                    <ColumnListItem>
+                        <cells>
+                            <Text text="{empId}"/>
+                            <Text text="{name}"/>
+                            <Text text="{age}"/>
+                            <Text text="{department}"/>
+                            <Text text="{country}"/>
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+
+    </Page>
+</mvc:View>

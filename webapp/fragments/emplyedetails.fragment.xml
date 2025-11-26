@@ -1,0 +1,13 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+    <Dialog id="empDialog" title="Employee Form">
+        <content>
+           
+        </content>
+        <beginButton>
+            <Button text="Save" press="onSave"/>
+        </beginButton>
+        <endButton>
+        <Button text="close" ></Button>
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>
